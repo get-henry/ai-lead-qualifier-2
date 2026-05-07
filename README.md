@@ -18,6 +18,8 @@ Built for Sales and RevOps leaders who are tired of manually triaging hundreds o
 
 ## Demo
 
+![AI Lead Qualifier Demo](demo.png)
+
 ```
 $ python qualifier.py sample_prospects.csv output.csv
 
