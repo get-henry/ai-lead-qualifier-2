@@ -8,6 +8,8 @@ import anthropic
 import csv
 import json
 import sys
+from dotenv import load_dotenv
+load_dotenv()
 from pathlib import Path
 
 

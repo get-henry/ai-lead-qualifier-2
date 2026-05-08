@@ -1,8 +1,7 @@
 .env
 *.pyc
 __pycache__/
-*.csv
+qualified_*.csv
+*_leads.csv
 !sample_*.csv
-brief_*.md
-revenue_report_*.md
 .DS_Store
